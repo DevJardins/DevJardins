@@ -1,7 +1,7 @@
 ### Hi, I'm Michael 👋
 I work in IT at a MSP and build tools for the TV in my living room.
 
-**🚀 [SideSpeed](https://github.com/DevJardins/SideSpeed)**: compiles sideloaded apps on Android TV and Fire TV ahead of time so they launch and run faster, and keeps them compiled after updates. Free, GPLv3, no tracking. → [sidespeed.app](https://sidespeed.app)
+**🚀 [SideSpeed](https://github.com/DevJardins/SideSpeed)**: compiles sideloaded apps on Android TV and Fire TV ahead of time so they launch and run faster, and keeps them compiled after updates. Free and GPLv3. → [sidespeed.app](https://sidespeed.app)
 
 <a href="https://sidespeed.app/results/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.sidespeed.app/badge/static.svg"><source media="(prefers-color-scheme: light)" srcset="https://api.sidespeed.app/badge/static.svg?theme=light"><img alt="Faster with SideSpeed" src="https://api.sidespeed.app/badge/static.svg"></picture></a>
 
