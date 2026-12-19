@@ -4,7 +4,7 @@
 
 I work in IT at a MSP and build tools for the TV in my living room.
 
-**[devjardins.com](https://devjardins.com)** · **[sidespeed.app](https://sidespeed.app)** · **[Discord](https://sidespeed.app/discord)** · **[X](https://x.com/devjardins)** · **[Reddit](https://reddit.com/u/bmd860)**
+**[devjardins.com](https://devjardins.com)** · **[sidespeed.app](https://sidespeed.app)** · **[Telegram](https://sidespeed.app/telegram)** · **[X](https://x.com/devjardins)** · **[Reddit](https://reddit.com/u/bmd860)**
 
 </div>
 
